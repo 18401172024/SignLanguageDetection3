@@ -1,0 +1,76 @@
+====================================================================
+SignSense AI - Model Accuracy Evaluation Proof
+====================================================================
+Timestamp     : 2026-12-12 22:35:10
+Model Weights : C:\SignLanguageDetection3\SignLanguageDetection3\model\best.pt
+Dataset       : C:\SignLanguageDetection3\SignLanguageDetection3\Sign_language_data (3).zip
+Settings      : img_size=416, conf_thres=0.35, iou_thres=0.45
+
+--- TEST SET (251 images) ---
+Top-1 Classification Accuracy (all confidences) : 95.62% (240/251)
+Classification Accuracy @ conf >= 0.35          : 95.62% (240/251)
+Detection + Class Accuracy (IoU >= 0.50)        : 95.62% (240/251)
+Missed Detections (below conf threshold)        : 0
+
+--- VALID SET (503 images) ---
+Top-1 Classification Accuracy (all confidences) : 95.03% (478/503)
+Classification Accuracy @ conf >= 0.35          : 95.03% (478/503)
+Detection + Class Accuracy (IoU >= 0.50)        : 95.03% (478/503)
+Missed Detections (below conf threshold)        : 0
+
+--- OVERALL COMBINED ACCURACY (VALIDATION + TEST) ---
+Total Evaluated Images                          : 754
+Total Correct Predictions @ conf >= 0.35        : 718/754
+Overall Total Accuracy                          : 95.23%
+Overall Detection + Class Accuracy (IoU >= 0.50): 95.23%
+
+--- TEST SET MISCLASSIFIED CASES ---
+   Zero -> O     (conf=0.6141) | hand1_0_bot_seg_4_cropped_jpeg.rf.ceab9997a308ee7a0199f3e4d9f5a7c8.jpg
+  Eight -> E     (conf=0.9572) | hand1_e_top_seg_1_cropped_jpeg.rf.b56b39491cc9693796eff0be81273cb9.jpg
+      H -> I     (conf=0.9435) | hand1_i_bot_seg_3_cropped_jpeg.rf.85799b6e37e0e148c374951aa807250e.jpg
+      T -> U     (conf=0.9660) | hand1_u_bot_seg_2_cropped_jpeg.rf.8d98ed498c2ae084b2c530c67e95d8d0.jpg
+      U -> V     (conf=0.9407) | hand1_v_bot_seg_3_cropped_jpeg.rf.7a3b206406ed1be33c1258d55f82724e.jpg
+      U -> V     (conf=0.9075) | hand1_v_dif_seg_2_cropped_jpeg.rf.e6829aa0379a961a85dd2f50cd92cab4.jpg
+   Zero -> O     (conf=0.8286) | hand2_0_left_seg_5_cropped_jpeg.rf.165f104241031d40b0a016c9e8ac7e22.jpg
+    Six -> W     (conf=0.9097) | hand2_6_top_seg_3_cropped_jpeg.rf.3b0dbbce2c2b276ae27f749ed9031dc7.jpg
+      M -> N     (conf=0.9401) | hand2_n_right_seg_3_cropped_jpeg.rf.18e8cb82cafa44a63d7bc990aebedefd.jpg
+      W -> Six   (conf=0.9090) | hand2_w_dif_seg_3_cropped_jpeg.rf.cd010392e9bd28565db0baacdedaec95.jpg
+  Seven -> Eight (conf=0.9266) | hand5_8_bot_seg_4_cropped_jpeg.rf.a36f4ca1b3b511c8cc7e43d397fb4451.jpg
+
+--- TEST SET PER-CLASS ACCURACY (36 CLASSES) ---
+  A     : 100.00% (6/6)
+  B     : 100.00% (8/8)
+  C     : 100.00% (10/10)
+  D     : 100.00% (4/4)
+  E     : 100.00% (10/10)
+  Eight :  87.50% (7/8)
+  F     : 100.00% (7/7)
+  Five  : 100.00% (5/5)
+  Four  : 100.00% (11/11)
+  G     : 100.00% (6/6)
+  H     :  66.67% (2/3)
+  I     : 100.00% (11/11)
+  J     : 100.00% (7/7)
+  K     : 100.00% (2/2)
+  L     : 100.00% (1/1)
+  M     :  80.00% (4/5)
+  N     : 100.00% (5/5)
+  Nine  : 100.00% (7/7)
+  O     : 100.00% (8/8)
+  One   : 100.00% (4/4)
+  P     : 100.00% (7/7)
+  Q     : 100.00% (4/4)
+  R     : 100.00% (9/9)
+  S     : 100.00% (7/7)
+  Seven :  75.00% (3/4)
+  Six   :  90.00% (9/10)
+  T     :  90.00% (9/10)
+  Three : 100.00% (8/8)
+  Two   : 100.00% (8/8)
+  U     :  77.78% (7/9)
+  V     : 100.00% (10/10)
+  W     :  90.91% (10/11)
+  X     : 100.00% (6/6)
+  Y     : 100.00% (7/7)
+  Z     : 100.00% (4/4)
+  Zero  :  77.78% (7/9)
